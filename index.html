@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veloria</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Step 1: Hey Beautiful -->
+    <div class="step active" id="step1">
+        <div class="card">
+            <h1 class="title">Hey Beautiful...</h1>
+            <button class="click-btn" onclick="nextStep(2)">Click Me</button>
+        </div>
+    </div>
+
+    <!-- Step 2: We've made so many memories -->
+    <div class="step" id="step2">
+        <div class="card">
+            <h1 class="title">We've made so many memories...</h1>
+            <button class="click-btn" onclick="nextStep(3)">Click Me</button>
+        </div>
+    </div>
+
+    <!-- Step 3: So I have a question -->
+    <div class="step" id="step3">
+        <div class="card">
+            <h1 class="title">So I have a question...</h1>
+            <button class="click-btn" onclick="nextStep(4)">Click Me</button>
+        </div>
+    </div>
+
+    <!-- Step 4: Final Question with Swapped Buttons -->
+    <div class="step" id="step4">
+        <div class="final-card">
+            <div class="heart-icon">❤️</div>
+            <h1 class="question">Will you be my Valentine?</h1>
+            <p class="subtext">(I promise to buy you chocolate 🍫)</p>
+            <div class="buttons-container">
+                <button class="no-btn" id="noBtn">No</button>
+                <button class="yes-btn" id="yesBtn">YES!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Page -->
+    <div class="step" id="successPage">
+        <div class="success-card">
+            <div class="big-heart">💖</div>
+            <h1 class="success-title">Yay! I HATEEEE YOU ! 💕</h1>
+            <p class="success-text">I can't wait !</p>
+            <a href="https://footballmonk.in/" class="website-link" target="_blank" > jerseyyy de doooo </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
